@@ -5,3 +5,4 @@
 3. Brainiac
 4. Darkseid
 5. Thanos
+6. Joker
